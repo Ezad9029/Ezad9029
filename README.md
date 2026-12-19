@@ -37,7 +37,7 @@ I'm a software developer based in Navi Mumbai, India, with a background in Infor
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [**Healthcare Tracker**](https://github.com/Ezad9029/healthcare-tracker) | A healthcare dashboard for managing appointments and schedules. | TypeScript, React |
+| [**Healthcare Tracker**](https://github.com/Ezad9029/healthcare-tracker) | A full-stack healthcare app with role-based dashboards, appointment booking, authentication and record management. | Next.js, TypeScript, Prisma, PostgreSQL |
 | [**LinkedIn Extractor**](https://github.com/Ezad9029/linkedIn-extractor) | A Chrome extension for extracting structured profile information. | TypeScript, Chrome APIs |
 | [**Notes App**](https://github.com/Ezad9029/notes-app) | A mobile notes app with CRUD functionality and dark mode. | React Native, Expo |
 
